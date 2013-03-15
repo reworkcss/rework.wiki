@@ -1,1 +1,1 @@
-Welcome to the rework wiki!
+ - [[Plugins]] - rework plugins
