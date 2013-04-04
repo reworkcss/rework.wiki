@@ -1,2 +1,3 @@
 - [rework-move-media](https://github.com/jonathanong/rework-move-media) - Aggregate media queries and move them to the end of the CSS file
 - [rework-inherit](https://github.com/jonathanong/rework-inherit) - More robust rule extending
+- [autoprefixer](https://github.com/ai/autoprefixer) - Add only actual prefixes for selected browsers
