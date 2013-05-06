@@ -1,1 +1,2 @@
  - [[Plugins]] - rework plugins
+ - [Simple connect / express middleware example](https://gist.github.com/finalclass/5521272)
