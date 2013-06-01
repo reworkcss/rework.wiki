@@ -1,5 +1,5 @@
 - [rework-move-media](https://github.com/jonathanong/rework-move-media) - Aggregate media queries and move them to the end of the CSS file
 - [rework-inherit](https://github.com/jonathanong/rework-inherit) - More robust rule extending
-- [rework-variables](https://github.com/jonathanong/rework-variables) - Variable support using `$`s
-- [rework-variant](https://github.com/bloglovin/node-rework-variant) - Variable support with _inline_ variables. As opposed to passing a JavaScript object to the plugin.
+- [rework-variables](https://github.com/jonathanong/rework-variables) - Variable support by passing an object
+- [rework-variant](https://github.com/bloglovin/node-rework-variant) - Variable support 
 - [autoprefixer](https://github.com/ai/autoprefixer) - Add only actual prefixes for selected browsers
