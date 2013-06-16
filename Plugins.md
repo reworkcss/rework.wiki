@@ -4,3 +4,4 @@
 - [rework-variant](https://github.com/bloglovin/node-rework-variant) - Variable support 
 - [autoprefixer](https://github.com/ai/autoprefixer) - Add only actual prefixes for selected browsers
 - [rework-ignore-selector](https://github.com/yields/rework-ignore-selector) - Ignore `[]` of selectors.
+- [rework-count](https://github.com/matthewmueller/rework-count) - Style elements based on the sibling count
