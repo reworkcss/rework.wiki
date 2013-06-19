@@ -3,6 +3,5 @@
 - [rework-variables](https://github.com/jonathanong/rework-variables) - Variable support by passing an object
 - [rework-variant](https://github.com/bloglovin/node-rework-variant) - Variable support 
 - [autoprefixer](https://github.com/ai/autoprefixer) - Add only actual prefixes for selected browsers
-- [rework-ignore-selector](https://github.com/yields/rework-ignore-selector) - Ignore `[]` of selectors.
 - [rework-count](https://github.com/matthewmueller/rework-count) - Style elements based on the sibling count
 - [rework-vars](https://github.com/visionmedia/rework-vars) - CSS spec style variables (that used to be in core)
