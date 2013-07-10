@@ -5,3 +5,5 @@
 - [autoprefixer](https://github.com/ai/autoprefixer) - Add only actual prefixes for selected browsers
 - [rework-count](https://github.com/matthewmueller/rework-count) - Style elements based on the sibling count
 - [rework-vars](https://github.com/visionmedia/rework-vars) - CSS spec style variables (that used to be in core)
+- [rework-shade](https://github.com/james2doyle/rework-shade) - Lighten/Darken support for rework
+- [rework-grid](https://github.com/rschmukler/rework-grid) - 960.gs inspired grid system for rework
