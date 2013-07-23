@@ -9,3 +9,4 @@
 - [rework-shade](https://github.com/james2doyle/rework-shade) - Lighten/Darken support for rework
 - [rework-grid](https://github.com/rschmukler/rework-grid) - 960.gs inspired grid system for rework
 - [rework-clearfix](https://github.com/fgnass/rework-clearfix) - Micro clearfix hack
+- [rework-default-unit](https://github.com/fgnass/rework-default-unit) - Default unit for numeric properties
