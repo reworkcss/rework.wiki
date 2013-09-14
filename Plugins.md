@@ -11,3 +11,4 @@
 - [rework-clearfix](https://github.com/fgnass/rework-clearfix) - Micro clearfix hack
 - [rework-default-unit](https://github.com/fgnass/rework-default-unit) - Default unit for numeric properties
 - [rework-npm](https://github.com/conradz/rework-npm) - `@import` CSS from NPM modules
+- [rework-parent](https://github.com/fgnass/rework-parent) - SASS-like parent selectors
