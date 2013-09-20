@@ -12,3 +12,6 @@
 - [rework-default-unit](https://github.com/fgnass/rework-default-unit) - Default unit for numeric properties
 - [rework-npm](https://github.com/conradz/rework-npm) - `@import` CSS from NPM modules
 - [rework-parent](https://github.com/fgnass/rework-parent) - SASS-like parent selectors
+- [rework-walk](https://github.com/intesso/rework-walk) - Recursively walk through all rules and keyframes
+- [rework-prefix-all-selectors](https://github.com/intesso/rework-prefix-all-selectors) - add prefixes to all selectors
+- [rework-bootstrap](https://github.com/intesso/rework-bootstrap) - make bootstrap css non obtrusive
