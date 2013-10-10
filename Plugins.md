@@ -1,7 +1,7 @@
-- [rework-move-media](https://github.com/jonathanong/rework-move-media) - Aggregate media queries and move them to the end of the CSS file
+- [rework-move-media](https://github.com/reworkcss/rework-move-media) - Aggregate media queries and move them to the end of the CSS file
 - [rework-no-media](https://github.com/adjohnson916/rework-no-media) - Unwrap media queries, e.g. for mobile-first design
-- [rework-inherit](https://github.com/jonathanong/rework-inherit) - CSS rule extending (included with rework as `rework.extend()`)
-- [rework-variables](https://github.com/jonathanong/rework-variables) - Variable support by passing an object
+- [rework-inherit](https://github.com/reworkcss/rework-inherit) - CSS rule extending (included with rework as `rework.extend()`)
+- [rework-variables](https://github.com/reworkcss/rework-variables) - Variable support by passing an object
 - [rework-variant](https://github.com/bloglovin/node-rework-variant) - Variable support 
 - [autoprefixer](https://github.com/ai/autoprefixer) - Add only actual prefixes for selected browsers
 - [rework-count](https://github.com/matthewmueller/rework-count) - Style elements based on the sibling count
