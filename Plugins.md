@@ -7,8 +7,8 @@
 ## Variables
 
 - [rework-vars](https://github.com/visionmedia/rework-vars) - CSS spec style variables (that used to be in core)
-- [rework-variant](https://github.com/bloglovin/node-rework-variant) - Variable support 
-- [rework-variables](https://github.com/reworkcss/rework-variables) - Minimal variable support by passing an object
+- [rework-variant](https://github.com/bloglovin/node-rework-variant) - Variable support by declaring as a CSS rule
+- [rework-variables](https://github.com/reworkcss/rework-variables) - Variable support by passing an object
 
 ## Other
 
