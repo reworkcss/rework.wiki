@@ -1,10 +1,19 @@
+## Media Queries
+
 - [rework-move-media](https://github.com/reworkcss/rework-move-media) - Aggregate media queries and move them to the end of the CSS file
 - [rework-no-media](https://github.com/adjohnson916/rework-no-media) - Unwrap media queries, e.g. for mobile-first design
-- [rework-variables](https://github.com/reworkcss/rework-variables) - Minimal variable support by passing an object
+- [queryless](https://github.com/iamdustan/queryless) - Create media-query free css files for archaic browser support
+
+## Variables
+
+- [rework-vars](https://github.com/visionmedia/rework-vars) - CSS spec style variables (that used to be in core)
 - [rework-variant](https://github.com/bloglovin/node-rework-variant) - Variable support 
+- [rework-variables](https://github.com/reworkcss/rework-variables) - Minimal variable support by passing an object
+
+## Other
+
 - [autoprefixer](https://github.com/ai/autoprefixer) - Add only actual prefixes for selected browsers
 - [rework-count](https://github.com/matthewmueller/rework-count) - Style elements based on the sibling count
-- [rework-vars](https://github.com/visionmedia/rework-vars) - CSS spec style variables (that used to be in core)
 - [rework-shade](https://github.com/james2doyle/rework-shade) - Lighten/Darken support for rework
 - [rework-grid](https://github.com/rschmukler/rework-grid) - 960.gs inspired grid system for rework
 - [rework-clearfix](https://github.com/fgnass/rework-clearfix) - Micro clearfix hack
@@ -14,7 +23,6 @@
 - [rework-walk](https://github.com/intesso/rework-walk) - Recursively walk through all rules and keyframes
 - [rework-prefix-all-selectors](https://github.com/intesso/rework-prefix-all-selectors) - add prefixes to all selectors
 - [rework-bootstrap](https://github.com/intesso/rework-bootstrap) - make bootstrap css non obtrusive
-- [queryless](https://github.com/iamdustan/queryless) - Create media-query free css files for archaic browser support
 
 ## Included Plugins
 
