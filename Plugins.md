@@ -24,6 +24,7 @@
 - [rework-prefix-all-selectors](https://github.com/intesso/rework-prefix-all-selectors) - add prefixes to all selectors
 - [rework-bootstrap](https://github.com/intesso/rework-bootstrap) - make bootstrap css non obtrusive
 - [rework-clone](https://github.com/isquariel/rework-clone) - clone properties from one selector to another
+- [rework-macro](https://github.com/andreypopp/rework-macro) - define and expand macros right in CSS (e.g. mixins from Stylus)
 
 ## Included Plugins
 
