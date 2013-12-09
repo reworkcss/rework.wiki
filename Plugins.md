@@ -25,6 +25,8 @@
 - [rework-bootstrap](https://github.com/intesso/rework-bootstrap) - make bootstrap css non obtrusive
 - [rework-clone](https://github.com/isquariel/rework-clone) - clone properties from one selector to another
 - [rework-macro](https://github.com/andreypopp/rework-macro) - define and expand macros right in CSS (e.g. mixins from Stylus)
+- [rework-importer](https://github.com/simme/rework-importer) - import CSS files into other CSS files using the "native" `@import` syntax as well as a custom syntax.
+- [rework-imagesize](https://github.com/simme/rework-imagesize) - set a selectors `width` and `height` based on the sizes of the given image.
 
 ## Included Plugins
 
