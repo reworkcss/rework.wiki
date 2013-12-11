@@ -1,3 +1,23 @@
+
+- [autoprefixer](https://github.com/ai/autoprefixer) - automatically add vendor prefixes based on the caniuse database
+- [rework-mixins](https://github.com/visionmedia/rework-mixins) - Various mixins
+- [rework-count](https://github.com/matthewmueller/rework-count) - Style elements based on the sibling count
+- [rework-shade](https://github.com/james2doyle/rework-shade) - Lighten/Darken support for rework
+- [rework-grid](https://github.com/rschmukler/rework-grid) - 960.gs inspired grid system for rework
+- [rework-clearfix](https://github.com/fgnass/rework-clearfix) - Micro clearfix hack
+- [rework-default-unit](https://github.com/fgnass/rework-default-unit) - Default unit for numeric properties
+- [rework-parent](https://github.com/fgnass/rework-parent) - SASS-like parent selectors
+- [rework-prefix-all-selectors](https://github.com/intesso/rework-prefix-all-selectors) - add prefixes to all selectors
+- [rework-bootstrap](https://github.com/intesso/rework-bootstrap) - make bootstrap css non obtrusive
+- [rework-clone](https://github.com/isquariel/rework-clone) - clone properties from one selector to another
+- [rework-macro](https://github.com/andreypopp/rework-macro) - define and expand macros right in CSS (e.g. mixins from Stylus)
+- [rework-imagesize](https://github.com/simme/rework-imagesize) - set a selectors `width` and `height` based on the sizes of the given image.
+
+## @import
+
+- [rework-npm](https://github.com/conradz/rework-npm) - `@import` CSS from NPM modules
+- [rework-importer](https://github.com/simme/rework-importer) - import CSS files into other CSS files using the "native" `@import` syntax as well as a custom syntax.
+
 ## Media Queries
 
 - [rework-move-media](https://github.com/reworkcss/rework-move-media) - Aggregate media queries and move them to the end of the CSS file
@@ -9,24 +29,6 @@
 - [rework-vars](https://github.com/visionmedia/rework-vars) - CSS spec style variables (that used to be in core)
 - [rework-variant](https://github.com/bloglovin/node-rework-variant) - Variable support by declaring as a CSS rule
 - [rework-variables](https://github.com/reworkcss/rework-variables) - Variable support by passing an object
-
-## Other
-
-- [autoprefixer](https://github.com/ai/autoprefixer) - Add only actual prefixes for selected browsers
-- [rework-mixins](https://github.com/visionmedia/rework-mixins) - Various mixins
-- [rework-count](https://github.com/matthewmueller/rework-count) - Style elements based on the sibling count
-- [rework-shade](https://github.com/james2doyle/rework-shade) - Lighten/Darken support for rework
-- [rework-grid](https://github.com/rschmukler/rework-grid) - 960.gs inspired grid system for rework
-- [rework-clearfix](https://github.com/fgnass/rework-clearfix) - Micro clearfix hack
-- [rework-default-unit](https://github.com/fgnass/rework-default-unit) - Default unit for numeric properties
-- [rework-npm](https://github.com/conradz/rework-npm) - `@import` CSS from NPM modules
-- [rework-parent](https://github.com/fgnass/rework-parent) - SASS-like parent selectors
-- [rework-prefix-all-selectors](https://github.com/intesso/rework-prefix-all-selectors) - add prefixes to all selectors
-- [rework-bootstrap](https://github.com/intesso/rework-bootstrap) - make bootstrap css non obtrusive
-- [rework-clone](https://github.com/isquariel/rework-clone) - clone properties from one selector to another
-- [rework-macro](https://github.com/andreypopp/rework-macro) - define and expand macros right in CSS (e.g. mixins from Stylus)
-- [rework-importer](https://github.com/simme/rework-importer) - import CSS files into other CSS files using the "native" `@import` syntax as well as a custom syntax.
-- [rework-imagesize](https://github.com/simme/rework-imagesize) - set a selectors `width` and `height` based on the sizes of the given image.
 
 ## Included Plugins
 
