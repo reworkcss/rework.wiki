@@ -1,4 +1,3 @@
-
 - [autoprefixer](https://github.com/ai/autoprefixer) - automatically add vendor prefixes based on the caniuse database
 - [rework-mixins](https://github.com/visionmedia/rework-mixins) - Various mixins
 - [rework-count](https://github.com/matthewmueller/rework-count) - Style elements based on the sibling count
@@ -12,6 +11,7 @@
 - [rework-clone](https://github.com/isquariel/rework-clone) - clone properties from one selector to another
 - [rework-macro](https://github.com/andreypopp/rework-macro) - define and expand macros right in CSS (e.g. mixins from Stylus)
 - [rework-imagesize](https://github.com/simme/rework-imagesize) - set a selectors `width` and `height` based on the sizes of the given image.
+- [rework-math](https://github.com/james2doyle/rework-math) - math plugin, like `calc()`
 
 ## @import
 
