@@ -1,4 +1,3 @@
- - [[Plugins]] - rework plugins
- - [[Utilities]] - rework utilities
+ - [[Plugins and Utilities]] - rework plugins and utilities
  - [Simple connect / express middleware example](https://gist.github.com/finalclass/5521272)
  - [[Wishlist]] - rework plugin wishlist
