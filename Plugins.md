@@ -23,6 +23,7 @@
 
 - [rework-move-media](https://github.com/reworkcss/rework-move-media) - Aggregate media queries and move them to the end of the CSS file
 - [rework-no-media](https://github.com/adjohnson916/rework-no-media) - Unwrap media queries, e.g. for mobile-first design
+- [rework-split-media](https://github.com/reworkcss/split-media) - Split your stylesheet by @media queries
 - [queryless](https://github.com/iamdustan/queryless) - Create media-query free css files for archaic browser support
 - [rework-breakpoints](https://github.com/klei-dev/rework-breakpoints) - Gives you a maintainable solution to handling media query breakpoints for different devices, with a syntax that's easy to remember
 
