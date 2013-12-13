@@ -12,6 +12,7 @@
 - [rework-macro](https://github.com/andreypopp/rework-macro) - define and expand macros right in CSS (e.g. mixins from Stylus)
 - [rework-imagesize](https://github.com/simme/rework-imagesize) - set a selectors `width` and `height` based on the sizes of the given image.
 - [rework-math](https://github.com/james2doyle/rework-math) - math plugin, like `calc()`
+- [rework-calc](https://github.com/klei-dev/rework-calc) - Add calculations support with a `calc()` function. Trying to calculate expressions and using CSS3 Calc function as fallback for expressions using mixed units.
 
 ## @import
 
@@ -23,6 +24,7 @@
 - [rework-move-media](https://github.com/reworkcss/rework-move-media) - Aggregate media queries and move them to the end of the CSS file
 - [rework-no-media](https://github.com/adjohnson916/rework-no-media) - Unwrap media queries, e.g. for mobile-first design
 - [queryless](https://github.com/iamdustan/queryless) - Create media-query free css files for archaic browser support
+- [rework-breakpoints](https://github.com/klei-dev/rework-breakpoints) - Gives you a maintainable solution to handling media query breakpoints for different devices, with a syntax that's easy to remember
 
 ## Variables
 
