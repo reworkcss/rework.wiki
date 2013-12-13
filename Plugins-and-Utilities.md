@@ -1,3 +1,11 @@
+# Utilities
+
+- [rework-visit](https://github.com/visionmedia/rework-visit) - Visit every declaration in a stylesheet
+- [rework-walk](https://github.com/intesso/rework-walk) - Recursively walk through all rules and keyframes
+- [css-whitespace](https://github.com/visionmedia/css-whitespace) - Nested and indented syntax like Stylus and SASS
+
+# Plugins
+
 - [autoprefixer](https://github.com/ai/autoprefixer) - automatically add vendor prefixes based on the caniuse database
 - [rework-mixins](https://github.com/visionmedia/rework-mixins) - Various mixins
 - [rework-count](https://github.com/matthewmueller/rework-count) - Style elements based on the sibling count
@@ -11,6 +19,9 @@
 - [rework-clone](https://github.com/isquariel/rework-clone) - clone properties from one selector to another
 - [rework-macro](https://github.com/andreypopp/rework-macro) - define and expand macros right in CSS (e.g. mixins from Stylus)
 - [rework-imagesize](https://github.com/simme/rework-imagesize) - set a selectors `width` and `height` based on the sizes of the given image.
+
+## Math
+
 - [rework-math](https://github.com/james2doyle/rework-math) - math plugin, like `calc()`
 - [rework-calc](https://github.com/klei-dev/rework-calc) - Add calculations support with a `calc()` function. Trying to calculate expressions and using CSS3 Calc function as fallback for expressions using mixed units.
 
@@ -19,7 +30,7 @@
 - [rework-npm](https://github.com/conradz/rework-npm) - `@import` CSS from NPM modules
 - [rework-importer](https://github.com/simme/rework-importer) - import CSS files into other CSS files using the "native" `@import` syntax as well as a custom syntax.
 
-## Media Queries
+## @media
 
 - [rework-move-media](https://github.com/reworkcss/rework-move-media) - Aggregate media queries and move them to the end of the CSS file
 - [rework-no-media](https://github.com/adjohnson916/rework-no-media) - Unwrap media queries, e.g. for mobile-first design
