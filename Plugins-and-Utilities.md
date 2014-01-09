@@ -3,6 +3,7 @@
 - [rework-visit](https://github.com/visionmedia/rework-visit) - Visit every declaration in a stylesheet
 - [rework-walk](https://github.com/intesso/rework-walk) - Recursively walk through all rules and keyframes
 - [css-whitespace](https://github.com/visionmedia/css-whitespace) - Nested and indented syntax like Stylus and SASS
+- [css-mediaquery](https://github.com/ericf/css-mediaquery) - Parses and determines if a given CSS Media Query matches a set of values via JavaScript.
 
 # Plugins
 
