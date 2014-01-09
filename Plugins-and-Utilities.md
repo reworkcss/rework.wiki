@@ -39,6 +39,7 @@
 - [rework-split-media](https://github.com/reworkcss/split-media) - Split your stylesheet by @media queries
 - [queryless](https://github.com/iamdustan/queryless) - Create media-query free css files for archaic browser support
 - [rework-breakpoints](https://github.com/klei-dev/rework-breakpoints) - Gives you a maintainable solution to handling media query breakpoints for different devices, with a syntax that's easy to remember
+- [css-mediaquery](https://github.com/ericf/css-mediaquery) - Parses and determines if a given CSS Media Query matches a set of values via JavaScript.
 
 ## Variables
 
