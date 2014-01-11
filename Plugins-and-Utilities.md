@@ -21,6 +21,7 @@
 - [rework-macro](https://github.com/andreypopp/rework-macro) - define and expand macros right in CSS (e.g. mixins from Stylus)
 - [rework-imagesize](https://github.com/simme/rework-imagesize) - set a selectors `width` and `height` based on the sizes of the given image.
 - [rework-palette](https://github.com/fgnass/rework-palette) - resolve custom color palettes (uses [clrs.cc](http://clrs.cc) by default)
+- [rework-modules](https://github.com/CamShaft/rework-modules) - Modular css with `:require`, `:locals` and `:exports`
 
 ## Math
 
