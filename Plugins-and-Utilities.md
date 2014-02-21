@@ -32,6 +32,7 @@
 
 - [rework-npm](https://github.com/conradz/rework-npm) - `@import` CSS from NPM modules
 - [rework-importer](https://github.com/simme/rework-importer) - import CSS files into other CSS files using the "native" `@import` syntax as well as a custom syntax.
+- [rework-inline](https://github.com/kevva/rework-inline) - Import CSS files using the native `@import` syntax with support for media queries.
 
 ## @media
 
