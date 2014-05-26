@@ -10,7 +10,7 @@ and queried:
 ```js
 rework.query("body > a.test");  // or similar
 ```
-it would return (pseudo):
+it would return:
 ```js
-{ color:"red", font-style:"italic", font-weight:"bold" }
+{ color:"red", font-style:"italic", font-weight:"bold" }  // pseudo
 ```
