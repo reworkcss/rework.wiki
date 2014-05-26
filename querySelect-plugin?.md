@@ -6,11 +6,11 @@ body > a {color:red}
 a {font-weight:bold}
 a.test {font-style:italic}
 ```
-querying
+and queried
 ```js
 rework.query("body > a.test");  // or similar
 ```
-would return (pseudo):
+it would return (pseudo):
 ```js
 { color:"red", font-style:"italic", font-weight:"bold" }
 ```
