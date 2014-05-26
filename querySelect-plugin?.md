@@ -8,6 +8,6 @@ a.test {font-style:italic}
 ```
 querying
 ```js
-rework.query("body>a.test");  // or similar
+rework.query("body > a.test");  // or similar
 ```
 would return all three of the above mentioned styles.
