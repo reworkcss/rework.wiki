@@ -1,6 +1,6 @@
 To avoid using jsdom for HTML+CSS parsing, it'd be great if Rework had, in the core or in a plugin, the ability to retrieve a stylesheet via a selector.
 
-If we had:
+If we parsed this with Rework:
 ```css
 body > a {color:red}
 a {font-weight:bold}
