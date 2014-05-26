@@ -1,4 +1,4 @@
-To avoid using jsdom, it'd be great if Rework had, in the core or via a plugin, the ability to retrieve a stylesheet by use of a selector.
+To avoid using jsdom, it'd be great if Rework had, in the core or in a plugin, the ability to retrieve a stylesheet via a selector.
 
 If we had
 ```css
