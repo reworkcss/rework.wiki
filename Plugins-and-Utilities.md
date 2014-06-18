@@ -7,7 +7,6 @@
 
 # Plugins
 
-- [autoprefixer](https://github.com/ai/autoprefixer) - automatically add vendor prefixes based on the caniuse database
 - [rework-mixins](https://github.com/visionmedia/rework-mixins) - Various mixins
 - [rework-count](https://github.com/matthewmueller/rework-count) - Style elements based on the sibling count
 - [rework-shade](https://github.com/james2doyle/rework-shade) - Lighten/Darken support for rework
