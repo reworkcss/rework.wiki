@@ -22,6 +22,9 @@
 - [rework-palette](https://github.com/fgnass/rework-palette) - resolve custom color palettes (uses [clrs.cc](http://clrs.cc) by default)
 - [rework-modules](https://github.com/CamShaft/rework-modules) - Modular css with `:require`, `:locals` and `:exports`
 - [rework-ie-limits](https://github.com/reworkcss/rework-ie-limits) - tests whether a chunk of CSS exceeds IE < 10's limit of 4095 selectors.
+- [rework-plugin-ease](https://github.com/reworkcss/rework-plugin-ease) - ease() plugin for rework, formerly included in core
+- [rework-plugin-references](https://github.com/reworkcss/rework-plugin-references) - references() plugin for rework, formerly included in core
+- [rework-plugin-colors(https://github.com/reworkcss/rework-plugin-colors) - colors() plugin for rework, formerly included in core
 
 ## Math
 
