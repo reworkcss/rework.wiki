@@ -25,6 +25,7 @@
 - [rework-plugin-ease](https://github.com/reworkcss/rework-plugin-ease) - ease() plugin for rework, formerly included in core
 - [rework-plugin-references](https://github.com/reworkcss/rework-plugin-references) - references() plugin for rework, formerly included in core
 - [rework-plugin-colors](https://github.com/reworkcss/rework-plugin-colors) - colors() plugin for rework, formerly included in core
+- [rework-color-distinguish](https://github.com/abruzzihraig/rework-color-distinguish) - pick a most contrast color between foreground & background by `contrast()`
 
 ## Math
 
