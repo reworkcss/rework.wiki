@@ -26,7 +26,6 @@
 - [rework-plugin-references](https://github.com/reworkcss/rework-plugin-references) - references() plugin for rework, formerly included in core
 - [rework-plugin-colors](https://github.com/reworkcss/rework-plugin-colors) - colors() plugin for rework, formerly included in core
 - [rework-color-distinguish](https://github.com/abruzzihraig/rework-color-distinguish) - pick a most contrast color between foreground & background by `contrast()`
-- [rework-media-features](https://github.com/n-fuse/rework-media-features) - support for Media Queries Level 4 `hover` @media feature
 
 ## Math
 
@@ -48,6 +47,7 @@
 - [rework-breakpoints](https://github.com/klei-dev/rework-breakpoints) - Gives you a maintainable solution to handling media query breakpoints for different devices, with a syntax that's easy to remember
 - [css-mediaquery](https://github.com/ericf/css-mediaquery) - Parses and determines if a given CSS Media Query matches a set of values via JavaScript.
 - [no-media-queries](https://github.com/danielhusar/no-media-queries) - Export the css without mediaqueries matching provided page width. 
+- [rework-media-features](https://github.com/n-fuse/rework-media-features) - support for Media Queries Level 4 `hover` @media feature
 
 ## Variables
 
