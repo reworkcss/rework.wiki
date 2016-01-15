@@ -26,6 +26,7 @@
 - [rework-plugin-references](https://github.com/reworkcss/rework-plugin-references) - references() plugin for rework, formerly included in core
 - [rework-plugin-colors](https://github.com/reworkcss/rework-plugin-colors) - colors() plugin for rework, formerly included in core
 - [rework-color-distinguish](https://github.com/abruzzihraig/rework-color-distinguish) - pick a most contrast color between foreground & background by `contrast()`
+- [rework-media-features](https://github.com/n-fuse/rework-media-features) - support for Media Queries Level 4 `hover` @media feature
 
 ## Math
 
